@@ -198,6 +198,7 @@ No Wayland-specific requirements, so you can use your xorg solution of choice to
 
 ## Screen Locking
 
+- [FrostByte](https://github.com/VladislavTsytrikov/frostbyte) - A zero-config background daemon that auto-suspends inactive GUI applications using SIGSTOP on GNOME/Wayland.
 * [gtklock](https://github.com/jovanlanik/gtklock) - GTK-based lockscreen for Wayland
 * [swayidle](https://github.com/swaywm/swayidle) - Idle management daemon for Wayland
 * [swaylock](https://github.com/swaywm/swaylock) - Screen locker for Wayland
